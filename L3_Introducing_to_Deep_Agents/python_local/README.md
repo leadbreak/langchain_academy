@@ -1,0 +1,2 @@
+- python 폴더에서 models.py를 수정
+- 사전에 ollama 설치 및 qwen 등 모델 pull 해놓을 것
